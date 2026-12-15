@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+exclude = ["vendor/ml-dsa-0.1.2"]
+members = ["crates/stade-core", "crates/stade-core-ffi", "crates/stade-keychain-add"]
+default-members = ["crates/stade-core", "crates/stade-core-ffi"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98.1"
+license = "GPL-3.0-only"
+publish = false

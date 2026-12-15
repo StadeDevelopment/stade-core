@@ -1,0 +1,7 @@
+[bindings.swift]
+module_name = "StadeCore"
+ffi_module_name = "StadeCoreFFI"
+
+[bindings.kotlin]
+package_name = "dev.stade.core"
+cdylib_name = "stade_core_ffi"

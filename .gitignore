@@ -1,0 +1,4 @@
+/target/
+/android/smoke/.gradle/
+/android/smoke/build/
+/android/smoke/local.properties

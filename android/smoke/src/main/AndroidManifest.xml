@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:allowBackup="false" android:label="Stade Core Android Smoke" />
+    <instrumentation
+        android:name=".SmokeRunner"
+        android:targetPackage="dev.stade.core.androidsmoke" />
+</manifest>
