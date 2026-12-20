@@ -1,3 +1,3 @@
-# BouncyCastle 1.84 sentetik test vektörleri
+# BouncyCastle 1.84 synthetic test vectors
 
-Bu dosyalar sentetik test anahtarları, şifreli metin, imza ve beklenen çıktıları içerir. Proje çalışma alanındaki `security-validation/vectors/beemio-bc-1.84-cross-impl-vectors.json` alanlarının hex kodu çözülerek oluşturuldu. `mlkem768_expanded_private`, aynı vektörün sentetik tohumu kullanılarak `security-validation/regression/stadesk/BcKemExpandedVector.java` ile üretildi.
+These files contain synthetic test keys, a ciphertext, a signature and the expected outputs. They were produced by hex-decoding the fields of a BouncyCastle 1.84 cross-implementation vector set. `mlkem768_expanded_private.bin` was generated with BouncyCastle from the synthetic seed of the same vector. None of these keys are used outside the tests.
